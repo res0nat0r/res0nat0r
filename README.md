@@ -4,8 +4,6 @@
 
 - [res0nat0r/projecteuler-solutions](https://github.com/res0nat0r/projecteuler-solutions) - Project Euler Solutions (2 months ago)
 - [res0nat0r/exercism](https://github.com/res0nat0r/exercism) - exercism.io solutions (1 year ago)
-- [res0nat0r/stacklands](https://github.com/res0nat0r/stacklands) - Stacklands Tech Trees (1 year ago)
-- [res0nat0r/haskellbook](https://github.com/res0nat0r/haskellbook) -  (1 year ago)
 
 #### 🌱 My latest projects
 
